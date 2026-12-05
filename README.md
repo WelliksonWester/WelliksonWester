@@ -34,8 +34,8 @@ How to reach me:
 My GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WelliksonWester&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WelliksonWester&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top Languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
