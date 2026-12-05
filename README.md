@@ -22,11 +22,9 @@ How to reach me:
 <a href="https://www.linkedin.com/in/welliksonwester/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-
 <a href="mailto:wellikson.dev@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
-
 <a href="https://www.instagram.com/eaewester/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
@@ -36,10 +34,10 @@ How to reach me:
 My GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=WelliksonWester&theme=dark&show_icons=true&hide_border=true" />
-  <img height="200" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=WelliksonWester&layout=compact&theme=dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WelliksonWester&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WelliksonWester&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WelliksonWester&theme=dark&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WelliksonWester&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
