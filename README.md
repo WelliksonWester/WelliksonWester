@@ -25,7 +25,7 @@ Desenvolvedor Full Stack e estudante de **Engenharia de Software** (UNIVAG), for
 
 ## 🚀 Projetos em destaque
 
-- **[ValorAgro](https://github.com/WelliksonWester/soy-pricing-engine)** ([demo](https://valoragro.vercel.app)): plataforma de precificação de soja em Next.js, TypeScript e Firebase. O motor de regras calcula Crush Spread, fretes CIF/FOB, ICMS interestadual e Funrural, com Clean Architecture e padrões Strategy e Facade.
+- **[ValorAgro](https://github.com/WelliksonWester/valoragro)** ([demo](https://valoragro.viwell.com.br/demo)): calcula quanto oferecer ao produtor pela saca de soja, do valor do esmagamento até a nota. Aplica Funrural, ICMS interestadual e IBS/CBS da reforma tributária pelas alíquotas vigentes na data da operação, define CFOP e CST e gera o modelo de nota e a instrução de faturamento em PDF. Feito em Next.js 15, TypeScript e Firestore, com o motor fiscal isolado em TypeScript puro (padrão Strategy, um imposto por classe) e coberto por testes em Vitest.
 - **[AgroFin-Tech](https://github.com/WelliksonWester/AgroFin-Tech)**: app mobile em React Native/Expo de gestão financeira para o agronegócio, onde atuei como líder técnico e desenvolvedor back-end.
 - **[DevCard](https://github.com/WelliksonWester/dev-card)**: app mobile em React Native com navegação, validação de formulários e renderização condicional.
 - **[cinema-mysql](https://github.com/WelliksonWester/cinema-mysql)**: modelagem de banco de dados relacional em MySQL.
